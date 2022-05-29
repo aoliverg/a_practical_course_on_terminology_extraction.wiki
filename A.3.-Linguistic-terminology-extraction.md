@@ -44,8 +44,31 @@ So a tipical set of POS patters, for English, using Spacyas a tagger and represe
 
 ## A.3.3. Automatic learning of POS patterns
 
+As we have seen, POS patterns are a very important part of the linguistic terminology extraction process. These POS patterns can be created manually or can be automatically learnt from a tagged corpus and a list of known terms. In the practical part we will see an implementation based on TBXTools that performs this functionality. This program needs:
 
+* a tagged corpus
+* a list of terms for the same language and subject
 
+AS we'll see i the practical part, the function for learning the POS-patterns has several parameters to be configured: 
+
+* show_frequencies (True/False): whether you want to see the frequencies, that is, the number of terms represented by this POS pattern, in the output.
+* representativity (%): the percent of terms of the term list present in the corpus represented by the set of learnt POS patterns.
+
+The program will give us a set of patterns as the following:
+
+```
+44	|#|ADJ |#|NOUN
+24	|#|ADJ #||NOUN
+24	|#|NOUN |#|ADP |#|NOUN
+16	|#|NOUN #||NOUN
+14	|#|NOUN |#|NOUN
+12	|#|ADJ |#|NOUN |#|NOUN
+6	#||NOUN |#|ADP |#|NOUN
+6	|#|NOUN |#|ADP #||NOUN
+3	#||VERB |#|ADJ |#|NOUN
+3	#||NOUN |#|ADP #||NOUN
+3	|#|ADJ |#|NOUN #||NOUN
+```
 
 
 
