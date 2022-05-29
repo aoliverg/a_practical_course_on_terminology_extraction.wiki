@@ -76,3 +76,6 @@ the term will be among all these bigrams, but a lot of non-term bigrams will be 
 
 ~~% ;~~
 
+We then get only the real term in the sentence. If we perform this process in a whole corpus, we will get a large list of term candidates. We then sort this list according to a given statistical measure, usually the frequency of apparition. The term candidates at the top of the list will be those with a higher change to be terms. Then a manual revision of the list of term candidates must be performed to accept or reject the candidates.
+
+
