@@ -101,10 +101,13 @@ Perform a linguistic extraction process using the linguistic-extractor and the P
 Use the program [POSPatternLearner](https://github.com/aoliverg/a_practical_course_on_terminology_extraction/tree/main/POSPatternLearner) to automatically learn a list of POS patterns. To do so, you'll need:
 
 * Your tagged corpus.
-* A list of terms for the language and subject. You can get a list of terms from:
- * from TermCat's Terminologia Oberta
- * from IATE
- * from a part of the term list obtained in A.4.3.a.
+* A list of terms for the language and subject. 
+
+You can get a list of terms from:
+
+* from [TermCat's Terminologia Oberta](https://www.termcat.cat/ca/terminologia-oberta)
+* from [IATE](https://iate.europa.eu/). Remember that you can download glossaries from IATE: [https://iate.europa.eu/download-iate](https://iate.europa.eu/download-iate) 
+* from a part of the term list obtained in A.4.3.a.
 
 #### e. Extraction (II)
 
