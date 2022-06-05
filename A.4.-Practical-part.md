@@ -13,6 +13,8 @@ To perform these activities you need a monolingual corpus of the language and su
 
 In this part we will use the [statistical_extractor](https://github.com/aoliverg/a_practical_course_on_terminology_extraction/tree/main/statistical_extractor) program. The instructions of use can be found in the [README.md](https://github.com/aoliverg/a_practical_course_on_terminology_extraction/tree/main/statistical_extractor#readme) file of the repository.
 
+Before performing these exercices, read throroughly the theory about [terminology extraction](https://github.com/aoliverg/a_practical_course_on_terminology_extraction/wiki/A.1.-Introduction) and about [statistical terminology extraction](https://github.com/aoliverg/a_practical_course_on_terminology_extraction/wiki/A.2.-Statistical-terminology-extraction).
+
 #### a. Basic procedure
 
 Perform the basic statistical term extraction on your corpus. Use a *n_min* of 2 and a *n_max* of 3 or 4. You need a stop word list for your language. Some stopwords are provided in the distribution of statistical_extractor. You can donwload more stopwords from this [link](https://files.pythonhosted.org/packages/1c/cb/d58290804b7a4c5daa42abbbe2a93c477ae53e45541b1825e86f0dfaaf63/stop-words-2018.7.23.tar.gz).
@@ -77,11 +79,22 @@ Looking at the results, try to improve the results editing the stop words file, 
 
 ### A.4.4. Linguistic term extraction
 
+In this part we will use the [linguistic-extractor](https://github.com/aoliverg/a_practical_course_on_terminology_extraction/tree/main/linguistic-extractor) to perform automatic terminology extraction with the linguistic strategy.
+
+Before performing these exercices, read throroughly the theory about [terminology extraction](https://github.com/aoliverg/a_practical_course_on_terminology_extraction/wiki/A.1.-Introduction) and about [linguistic terminology extraction](https://github.com/aoliverg/a_practical_course_on_terminology_extraction/wiki/A.3.-Linguistic-terminology-extraction).
+
 #### a. Tagging the corpora
+
+The first step to perform linguistic terminology extraction is to POS tag the corpus. Use one of the available POS taggers available in this course.
 
 #### b. Manual creation of the POS pattern list
 
+We need a set of POS patterns to extract the terms. These POS patterns will depend on the language and on the tag set used by the POS tagger. Try to write a list of terms and to express these using the POS patterns described in the theory. We will firstly use this list to perform an extraction process.
+
 #### c. Extraction (I)
+
+Perform a linguistic extraction process using the linguistic-extractor and the POS pattern list created in b. Run the program and manually evaluate the first **100** term candidates and calculate the % of precision.
+
 
 #### d. Automatic learning of POS patterns
 
