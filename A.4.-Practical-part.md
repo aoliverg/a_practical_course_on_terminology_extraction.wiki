@@ -11,13 +11,65 @@ To perform these activities you need a monolingual corpus of the language and su
 
 ### A.4.3. Statistical term extraction
 
+In this part we will use the [statistical_extractor](https://github.com/aoliverg/a_practical_course_on_terminology_extraction/tree/main/statistical_extractor) program. The instructions of use can be found in the [README.md](https://github.com/aoliverg/a_practical_course_on_terminology_extraction/tree/main/statistical_extractor#readme) file of the repository.
+
 #### a. Basic procedure
 
-Manual evaluate first 100 candidates.
+Perform the basic statistical term extraction on your corpus. Use a *n_min* of 2 and a *n_max* of 3 or 4. You need a stop word list for your language. Some stopwords are provided in the distribution of statistical_extractor. You can donwload more stopwords from this [link](https://files.pythonhosted.org/packages/1c/cb/d58290804b7a4c5daa42abbbe2a93c477ae53e45541b1825e86f0dfaaf63/stop-words-2018.7.23.tar.gz).
+
+In this basic procedure we will use only stop-words. The config-statistica-extractor.yaml should look something like:
+
+```
+project_name: statistical.sqlite
+tokenizer: MTUOC_tokenizer_eng **#Use the tokenizer for your languager or MTUOC_tokenizer_gen**
+   #tokenizer name or None
+lang: en **#write the code of your language**
+n_min: 2 
+n_max: 3 **#use 3 or 4**
+min_freq: 2
+stopwords: stop-eng.txt **#use the stopwords for your language**
+   # stopwords file or None
+inner_stopwords: None
+   # inner stopwords file or None
+case_normalization: False
+   # True or False
+nest_normalization: False
+   # True of False
+regexp_exclusion: None
+   # exclusion file or None
+show_frequency: True
+   # True of False
+```
+
+Run the program and manually evaluate the first **100** term candidates and calculate the % of precision.
 
 #### b. Implementing some improvements
 
-Manual evaluate first 100 candidates.
+Now we are going to activate the available improvements of the extraction process, namely: inner stopwords, case normalization, nest_normalization and regular expression rejection list. As for the inner stopwords, if there is any available for your languages, create a text file with on word per line (think on conjunctions or other words that are not likely to be in the middle of a term). The config-statistica-extractor.yaml should look something like:
+
+```
+project_name: statistical.sqlite
+tokenizer: MTUOC_tokenizer_eng **#Use the tokenizer for your languager or MTUOC_tokenizer_gen**
+   #tokenizer name or None
+lang: en **#write the code of your language**
+n_min: 2 
+n_max: 3 **#use 3 or 4**
+min_freq: 2
+stopwords: stop-eng.txt **#use the stopwords for your language**
+   # stopwords file or None
+inner_stopwords: YOUR_INNER_STOPWORDS_FILE_NAME
+   # inner stopwords file or None
+case_normalization: True
+   # True or False
+nest_normalization: True
+   # True of False
+regexp_exclusion: True
+   # exclusion file or None
+show_frequency: True
+   # True of False
+```
+
+Run the program and manually evaluate the first **100** term candidates and calculate the % of precision.
 
 #### c. Editing stop words, inner stopwords and regular expression rejection list.
 
