@@ -21,13 +21,13 @@ In this basic procedure we will use only stop-words. The config-statistica-extra
 
 ```
 project_name: statistical.sqlite
-tokenizer: MTUOC_tokenizer_eng **#Use the tokenizer for your languager or MTUOC_tokenizer_gen**
+tokenizer: MTUOC_tokenizer_eng #Use the tokenizer for your languager or MTUOC_tokenizer_gen
    #tokenizer name or None
-lang: en **#write the code of your language**
+lang: en #write the code of your language
 n_min: 2 
-n_max: 3 **#use 3 or 4**
+n_max: 3 #use 3 or 4
 min_freq: 2
-stopwords: stop-eng.txt **#use the stopwords for your language**
+stopwords: stop-eng.txt #use the stopwords for your language
    # stopwords file or None
 inner_stopwords: None
    # inner stopwords file or None
@@ -49,13 +49,13 @@ Now we are going to activate the available improvements of the extraction proces
 
 ```
 project_name: statistical.sqlite
-tokenizer: MTUOC_tokenizer_eng **#Use the tokenizer for your languager or MTUOC_tokenizer_gen**
+tokenizer: MTUOC_tokenizer_eng #Use the tokenizer for your languager or MTUOC_tokenizer_gen
    #tokenizer name or None
-lang: en **#write the code of your language**
+lang: en #write the code of your language
 n_min: 2 
-n_max: 3 **#use 3 or 4**
+n_max: 3 #use 3 or 4
 min_freq: 2
-stopwords: stop-eng.txt **#use the stopwords for your language**
+stopwords: stop-eng.txt #use the stopwords for your language
    # stopwords file or None
 inner_stopwords: YOUR_INNER_STOPWORDS_FILE_NAME
    # inner stopwords file or None
@@ -73,8 +73,7 @@ Run the program and manually evaluate the first **100** term candidates and calc
 
 #### c. Editing stop words, inner stopwords and regular expression rejection list.
 
-Manual evaluate first 100 candidates.
-
+Looking at the results, try to improve the results editing the stop words file, inner stop words file and regular expression rejection list. Once edited these files, run the extraction process again and manually evaluate the first **100** term candidates and calculate the % of precision.
 
 ### A.4.4. Linguistic term extraction
 
