@@ -102,9 +102,9 @@ Use the program [POSPatternLearner](https://github.com/aoliverg/a_practical_cour
 
 * Your tagged corpus.
 * A list of terms for the language and subject. You can get a list of terms from:
-** from TermCat's Terminologia Oberta
-** from IATE
-** from a part of the term list obtained in A.4.3.a.
+ * from TermCat's Terminologia Oberta
+ * from IATE
+ * from a part of the term list obtained in A.4.3.a.
 
 #### e. Extraction (II)
 
